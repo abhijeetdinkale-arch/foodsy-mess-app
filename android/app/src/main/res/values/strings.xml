@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Foodsy</string>
+    <string name="title_activity_main">Foodsy</string>
+    <string name="package_name">com.messmate.app</string>
+    <string name="custom_url_scheme">com.messmate.app</string>
+    <string name="widget_name">Today\'s Mess Menu</string>
+    <string name="widget_description">Live meal status, timings and dishes</string>
+</resources>

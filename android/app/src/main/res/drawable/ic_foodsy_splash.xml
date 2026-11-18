@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Crisp HD Foodsy mark scaled comfortably inside Android 12+ circular splash safe zone -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.68"
+        android:scaleY="0.68">
+        <!-- Bent straw -->
+        <path
+            android:pathData="M214,150 C214,132 224,114 246,106 L252,104"
+            android:strokeWidth="14"
+            android:strokeColor="#FAF6ED"
+            android:strokeLineCap="round" />
+        <!-- Cup lid -->
+        <path
+            android:fillColor="#FAF6ED"
+            android:pathData="M154,154 H238 A6,6 0 0 1 244,160 V170 A6,6 0 0 1 238,176 H154 A6,6 0 0 1 148,170 V160 A6,6 0 0 1 154,154 Z" />
+        <!-- Cup body -->
+        <path
+            android:fillColor="#FAF6ED"
+            android:pathData="M158,182 L234,182 L221,364 L171,364 Z" />
+        <!-- Top bun -->
+        <path
+            android:fillColor="#FAF6ED"
+            android:pathData="M224,274 C224,248 250,236 294,236 C338,236 364,248 364,274 Z" />
+        <!-- Middle patty/cheese band -->
+        <path
+            android:fillColor="#FAF6ED"
+            android:pathData="M224,282 H364 A18,18 0 0 1 382,300 A18,18 0 0 1 364,318 H224 A18,18 0 0 1 206,300 A18,18 0 0 1 224,282 Z" />
+        <!-- Purple wave cutout -->
+        <path
+            android:pathData="M224,300 Q242,288 260,300 T296,300 T332,300 T366,300"
+            android:strokeWidth="10"
+            android:strokeColor="#3B1768"
+            android:strokeLineCap="round" />
+        <!-- Bottom bun -->
+        <path
+            android:fillColor="#FAF6ED"
+            android:pathData="M226,326 L362,326 C356,352 334,364 294,364 C254,364 232,352 226,326 Z" />
+    </group>
+</vector>
