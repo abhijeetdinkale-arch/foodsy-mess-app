@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-condensed: 'Barlow Condensed', 'Plus Jakarta Sans', sans-serif;
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* Clean Purple & White + AMOLED Black Accents (loooongtalk inspired) */
+    --canvas-bg: #F8F7FC;
+    --canvas-tint: #EFEAF9;
+    --surface-card: #FFFFFF;
+    --surface-tile: #F2EFFA;
+    --surface-tint: #EAE3FA;
+
+    --accent-purple: #3B1768;
+    --accent-purple-deep: #260E47;
+    --accent-purple-bright: #6D28D9;
+    --accent-purple-text: #5B21B6;
+    --accent-purple-soft: #EDE9FE;
+
+    --accent-amoled: #000000;
+    --accent-amoled-hover: #181424;
+    --accent-amoled-ink: #FFFFFF;
+
+    --ink-primary: #09090B;
+    --ink-secondary: #52525B;
+    --hairline: rgba(24, 16, 48, 0.09);
+
+    --status-open-bg: #DCFCE7;
+    --status-open-ink: #15803D;
+  }
+
+  :root[data-theme='amoled'] {
+    color-scheme: dark;
+    /* Refined True-Black AMOLED Mode + Deep Royal Purple + Crisp Zinc Surfaces */
+    --canvas-bg: #000000;
+    --canvas-tint: #09090E;
+    --surface-card: #111116;
+    --surface-tile: #1A1A22;
+    --surface-tint: #251B3D;
+
+    --accent-purple: #2E1159;
+    --accent-purple-deep: #1E0A3D;
+    --accent-purple-bright: #A855F7;
+    --accent-purple-text: #D8B4FE;
+    --accent-purple-soft: #24163D;
+
+    --accent-amoled: #FFFFFF;
+    --accent-amoled-hover: #E4E4E7;
+    --accent-amoled-ink: #09090B;
+
+    --ink-primary: #F4F4F5;
+    --ink-secondary: #A1A1AA;
+    --hairline: rgba(255, 255, 255, 0.11);
+
+    --status-open-bg: rgba(34, 197, 94, 0.16);
+    --status-open-ink: #4ADE80;
+  }
+
+  html {
+    background-color: var(--canvas-bg);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--canvas-bg);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-condensed {
+    font-family: var(--font-condensed);
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button,
+  [role="button"],
+  a[href],
+  select,
+  summary,
+  input[type="checkbox"],
+  input[type="radio"],
+  label[for] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [role="button"][aria-disabled="true"],
+  input:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-purple-bright);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+:root[data-native="true"] .pt-safe {
+  padding-top: max(2rem, env(safe-area-inset-top));
+}
+
+.cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 280px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
