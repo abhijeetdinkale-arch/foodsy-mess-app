@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#3B1768"/>
+  <!-- Tall cup + lid + bent straw -->
+  <path d="M214 150 C214 132, 224 114, 246 106 L252 104" stroke="#FAF6ED" stroke-width="14" stroke-linecap="round"/>
+  <rect x="148" y="154" width="96" height="22" rx="6" fill="#FAF6ED"/>
+  <path d="M158 182 L234 182 L221 364 L171 364 Z" fill="#FAF6ED"/>
+  <!-- Overlapping burger / sub with wavy filling -->
+  <path d="M224 274 C224 248, 250 236, 294 236 C338 236, 364 248, 364 274 Z" fill="#FAF6ED"/>
+  <rect x="206" y="282" width="176" height="36" rx="18" fill="#FAF6ED"/>
+  <path d="M224 300 Q242 288 260 300 T296 300 T332 300 T366 300" stroke="#3B1768" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M226 326 L362 326 C356 352, 334 364, 294 364 C254 364, 232 352, 226 326 Z" fill="#FAF6ED"/>
+</svg>
